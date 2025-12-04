@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portofolio Gema Fitri Ramadani</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            soft: {
+              green: '#a8d5ba',
+              beige: '#f5f0e6',
+              sage: '#8fb8a3',
+              cream: '#fdf8f1'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background: linear-gradient(135deg, #fdf8f1 0%, #f5f0e6 100%); font-family: 'Segoe UI', sans-serif; }
+    .error-text { color: #ef4444; font-size: 0.875rem; margin-top: 0.25rem; }
+    .success-message { background: #d1fae5; color: #065f46; padding: 1rem; border-radius: 1rem; text-align: center; margin-bottom: 1rem; }
+  </style>
+</head>
+<body class="min-h-screen text-gray-800">
+
+<div class="container mx-auto p-6 max-w-6xl">
+
+
+  <!-- Kontak (diperbarui) -->
+  <section class="my-16">
+    <div class="max-w-2xl mx-auto bg-white/90 backdrop-blur-sm rounded-3xl p-10 shadow-xl border border-soft-green/30">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-8 text-soft-green">Ayo, Ceritain Ide Anda!</h2>
+
+      <!-- Tempat untuk pesan sukses -->
+      <div id="successMessage" class="success-message hidden"></div>
+
+      <form id="contactForm" novalidate class="space-y-6">
+        <div class="relative">
+          <input 
+            type="text" 
+            id="name" 
+            placeholder="Nama" 
+            class="w-full px-4 py-3 rounded-xl border border-soft-green/50 bg-white/70 focus:outline-none focus:ring-2 focus:ring-soft-green transition peer"
+          >
+          <p class="error-text hidden" id="nameError">Nama wajib diisi ya!</p>
+        </div>
+
+        <div class="relative">
+          <input 
+            type="email" 
+            id="email" 
+            placeholder="Email" 
+            class="w-full px-4 py-3 rounded-xl border border-soft-green/50 bg-white/70 focus:outline-none focus:ring-2 focus:ring-soft-green transition peer"
+          >
+          <p class="error-text hidden" id="emailError">Email tidak valid, coba lagi dong!</p>
+        </div>
+
+        <div class="relative">
+          <textarea 
+            rows="5" 
+            id="message" 
+            placeholder="Spill ide gila kamu..." 
+            class="w-full px-4 py-3 rounded-xl border border-soft-green/50 bg-white/70 focus:outline-none focus:ring-2 focus:ring-soft-green resize-none transition peer"
+          ></textarea>
+          <p class="error-text hidden" id="messageError">Pesan jangan sampai kosong ya!</p>
+        </div>
+
+        <div class="text-center">
+          <button 
+            type="submit" 
+            class="px-8 py-3 bg-gradient-to-r from-soft-green to-soft-sage text-white font-bold rounded-full shadow-md hover:from-soft-sage hover:to-soft-green transition">
+            Kirim Pesan Ajaib
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
